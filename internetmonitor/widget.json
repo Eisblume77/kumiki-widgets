@@ -1,0 +1,25 @@
+{
+  "schema": 2,
+  "id": "marco.internetmonitor",
+  "name": "Internet 24 h",
+  "version": "1.0.3",
+  "minFirmware": "0.23.0",
+  "theme": "system",
+  "entry": "main.lua",
+  "display": {
+    "source": "script"
+  },
+  "permissions": {
+    "hosts": ["www.gstatic.com"],
+    "local": [
+      {
+        "key": "router",
+        "label": "FRITZ!Box erreichbar",
+        "path": "/jason_boxinfo.xml",
+        "interval": 60
+      }
+    ],
+    "overlay": true,
+    "notifications": true
+  }
+}
